@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "615114536109",
+    "project_id": "zxc-exam",
+    "storage_bucket": "zxc-exam.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:615114536109:android:4d6e331a34afb29e600224",
+        "android_client_info": {
+          "package_name": "com.example.my_flutter_exam"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEgTvOZ4vbGnn6m7V4GF8i0AzUzReT0Xs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:615114536109:android:745843793d3632d0600224",
+        "android_client_info": {
+          "package_name": "com.example.practice"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEgTvOZ4vbGnn6m7V4GF8i0AzUzReT0Xs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
